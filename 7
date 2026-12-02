@@ -1,0 +1,51 @@
+DEVICES:
+
+PC0
+PC1
+Cisco 2960 Switch
+
+
+CONNECTIONS:
+
+PC0 FastEthernet0 -> Switch0 FastEthernet0/1
+
+PC1 FastEthernet0 -> Switch0 FastEthernet0/2
+
+
+PC0 CONFIGURATION:
+
+IP Address: 192.168.1.10
+
+Subnet Mask: 255.255.255.0
+
+
+PC1 CONFIGURATION:
+
+IP Address: 192.168.1.20
+
+Subnet Mask: 255.255.255.0
+
+
+FROM PC0 COMMAND PROMPT:
+
+ping 192.168.1.20
+
+
+SAVE FILE AS:
+
+Exp7_LAN.pkt
+
+
+OUTPUT:
+
+PC0> ping 192.168.1.20
+
+Reply from 192.168.1.20: bytes=32 time<1ms TTL=128
+
+Reply from 192.168.1.20: bytes=32 time<1ms TTL=128
+
+Reply from 192.168.1.20: bytes=32 time<1ms TTL=128
+
+Reply from 192.168.1.20: bytes=32 time<1ms TTL=128
+
+Packets: Sent = 4, Received = 4, Lost = 0 (0% loss)
